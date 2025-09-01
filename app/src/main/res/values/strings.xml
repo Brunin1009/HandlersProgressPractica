@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">HandlerProgressPractica</string>
+    <string name="btnDescarga">Descargar Archivo</string>
+    <string name="tvDescripcion">Para realizar la descarga presione el boton download</string>
+    <string name="descarga_completada">Descarga completada</string>
+    <string name="btn_siguiente">Siguiente</string>
+    <string name="tv_iniciando_descarga">Iniciando la descarga en breve...</string>
+</resources>
